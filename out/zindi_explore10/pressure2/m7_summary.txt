@@ -1,0 +1,127 @@
+# M7 crossing types (lift (i)>=6, quiet (i)<3, weak in between). All 73755 windows, over T_match 641
+crossings by type: {'lift': 416, 'quiet': 201, 'weak': 24} quiet share 0.314
+             site  recs  windows  days  all_pm  all_lo  all_hi  all_n  lift_pm  lift_lo  lift_hi  lift_n  quiet_pm  quiet_n  weak_n  lift1_pm  lift1_lo  lift1_hi  lift1_n
+   1 Richards Bay 0,1,2    24000   745   22.96   18.12   28.00    551    14.54    12.53    16.62     349      7.75      186      16      6.42      5.09      7.77      154
+     10 Sea Point     9      454     3    0.00    0.00    0.00      0     0.00     0.00     0.00       0      0.00        0       0      0.00      0.00      0.00        0
+  13 Saldhana Bay  8,10    15299   103    1.50    0.86    2.21     23     1.31     0.71     1.95      20      0.13        2       1      2.09      1.29      2.99       32
+         2 Durban     3     5576    31    1.08    0.36    1.95      6     1.08     0.36     1.95       6      0.00        0       0      1.79      0.91      2.85       10
+    4 Bird Island   4,5     5876    66    0.17    0.00    0.50      1     0.00     0.00     0.00       0      0.17        1       0      0.00      0.00      0.00        0
+5 St Croix Island 4,5,6    21581   291    1.16    0.67    1.72     25     0.93     0.50     1.44      20      0.09        2       3      1.99      1.35      2.70       43
+     7 St_Francis     7      421   134   49.88   31.78   70.26     21    49.88    31.78    70.26      21      0.00        0       0      2.38      0.00      7.04        1
+      9 Fish Hoek     8      548     4   25.55    0.00   48.31     14     0.00     0.00     0.00       0     18.25       10       4      0.00      0.00      0.00        0
+RB lift lower bound 12.53 vs max lift upper bound of the 3 long stations 1.95 → keep the RB sentence (quote the lift value)
+also at T_1%: RB lift1 lower bound 5.09 vs max lift1 upper bound of the 3 long stations 2.99 → holds
+station pairs whose lift intervals do not overlap: ['1 Richards Bay > 13 Saldhana Bay (also at T_1%: yes)', '1 Richards Bay > 2 Durban (also at T_1%: yes)', '1 Richards Bay > 4 Bird Island (also at T_1%: yes)', '1 Richards Bay > 5 St Croix Island (also at T_1%: yes)', '13 Saldhana Bay > 4 Bird Island (also at T_1%: yes)', '2 Durban > 4 Bird Island (also at T_1%: yes)', '5 St Croix Island > 4 Bird Island (also at T_1%: yes)']
+Fish Hoek: 14 crossing windows, (i)>=6: 0, quiet 10 → left out of the ranking
+             site  rec  windows  over  lift  weak  quiet  quiet_pm  quiet_lo  quiet_hi  quiet_share
+   1 Richards Bay    0     8000   191   179    11      1      0.12       0.0      0.37         0.01
+   1 Richards Bay    1     8000   115   112     2      1      0.12       0.0      0.37         0.01
+   1 Richards Bay    2     8000   245    58     3    184     23.00      10.0     37.25         0.75
+     10 Sea Point    9      454     0     0     0      0      0.00       0.0      0.00         0.00
+  13 Saldhana Bay    8     7299     4     2     0      2      0.27       0.0      0.83         0.50
+  13 Saldhana Bay   10     8000    19    18     1      0      0.00       0.0      0.00         0.00
+         2 Durban    3     5576     6     6     0      0      0.00       0.0      0.00         0.00
+    4 Bird Island    4     5743     1     0     0      1      0.17       0.0      0.53         1.00
+    4 Bird Island    5      133     0     0     0      0      0.00       0.0      0.00         0.00
+5 St Croix Island    4     5581     6     4     0      2      0.36       0.0      1.07         0.33
+5 St Croix Island    5     8000    16    15     1      0      0.00       0.0      0.00         0.00
+5 St Croix Island    6     8000     3     1     2      0      0.00       0.0      0.00         0.00
+     7 St_Francis    7      421    21    21     0      0      0.00       0.0      0.00         0.00
+      9 Fish Hoek    8      548    14     0     4     10     18.25       0.0     33.82         0.71
+lift ‰ compared (6 and 8):
+hi                     6      8
+site                           
+1 Richards Bay     14.54  14.00
+10 Sea Point        0.00   0.00
+13 Saldhana Bay     1.31   1.31
+2 Durban            1.08   0.72
+4 Bird Island       0.00   0.00
+5 St Croix Island   0.93   0.88
+7 St_Francis       49.88  49.88
+9 Fish Hoek         0.00   0.00
+station order (6): ['7 St_Francis', '1 Richards Bay', '13 Saldhana Bay', '2 Durban', '5 St Croix Island', '10 Sea Point', '4 Bird Island', '9 Fish Hoek'] 
+station order (8): ['7 St_Francis', '1 Richards Bay', '13 Saldhana Bay', '5 St Croix Island', '2 Durban', '10 Sea Point', '4 Bird Island', '9 Fish Hoek']
+# seen vs unseen (the 9 recorders cnn2_mix saw in training, same windows)
+ kind  windows  out_over  in_over  both  in_only
+  all    57908       432       10     7        3
+ lift    16649       235        9     6        3
+quiet    26433       188        0     0        0
+ weak    14826         9        1     1        0
+windows crossing for the seen model:         site_o  rec                  t0    k         i    om
+1 Richards Bay    1 2021-01-20 15:30:00 lift 14.873201  True
+1 Richards Bay    1 2021-01-20 22:16:00 lift 12.647019  True
+1 Richards Bay    1 2021-01-21 12:36:00 lift 11.906063 False
+1 Richards Bay    1 2021-01-22 07:08:00 lift 13.773157  True
+1 Richards Bay    1 2021-03-09 15:03:00 lift 11.532184 False
+1 Richards Bay    1 2021-04-06 06:27:00 weak  5.910350  True
+1 Richards Bay    1 2021-07-18 11:30:00 lift 14.228929  True
+1 Richards Bay    2 2023-04-09 09:11:00 lift 18.315973  True
+1 Richards Bay    2 2023-06-29 19:28:00 lift 17.528664  True
+      2 Durban    3 2025-11-19 18:58:00 lift 16.834971 False
+minutes per window 15, windows with missing minutes 0
+# M10 by type
+            group      type  windows  out_pm  out_n  in_windows  in_pm  in_n  energy_pm  out_and_seen  out_and_in
+              all    passby     2144   26.59     57        1607   0.62     1     274.25            36           1
+              all      step     7988   27.67    221        5297   1.32     7     568.48           123           5
+              all reference    22773    2.99     68       18204   0.00     0       0.00            62           0
+   1 Richards Bay    passby     1068   45.88     49         696   1.44     1     323.03            28           1
+   1 Richards Bay      step     3168   60.92    193        1859   3.77     7     701.70            96           5
+   1 Richards Bay reference     4285   14.00     60        3095   0.00     0       0.00            59           0
+  13 Saldhana Bay    passby      321   12.46      4         165   0.00     0     398.75             4           0
+  13 Saldhana Bay      step     2869    4.18     12        1514   0.00     0     511.33            11           0
+  13 Saldhana Bay reference     5742    0.35      2        2682   0.00     0       0.00             0           0
+5 St Croix Island    passby      487    4.11      2         487   0.00     0     137.58             2           0
+5 St Croix Island      step     1106    5.42      6        1106   0.00     0     316.46             6           0
+5 St Croix Island reference     8401    0.24      2        8401   0.00     0       0.00             2           0
+         2 Durban    passby      160    0.00      0         160   0.00     0     206.25             0           0
+         2 Durban      step      574    5.23      3         574   0.00     0     508.71             3           0
+         2 Durban reference     2467    0.00      0        2467   0.00     0       0.00             0           0
+passby unseen ‰ / reference unseen ‰ = 8.9 → less than 10x
+share of passby windows crossing for the unseen model 0.027 (below 10%: most passby-like lifts do not cross the threshold)
+of 36 passby windows crossing for the unseen model (9 seen recorders), also crossing for the seen model 1
+# missing minutes
+ windows  with_missing  out_pm_missing  out_pm_complete
+   73755             0             NaN            8.691
+# M8 rec 2: days 2022-10-04 to 2024-05-25 (250 days, 8000 windows), crossings 245, quiet 184
+by month:
+         windows  over  quiet  steps
+t0                                  
+2022-10      647     3      0     61
+2022-11      281     2      0     15
+2023-01      111     0      0      4
+2023-03       83     1      0     14
+2023-04      584     4      0     73
+2023-05      151     2      0     36
+2023-06      391     7      0     51
+2023-07      661     9      0     95
+2023-08      655    11      0     82
+2023-09      419     0      0     21
+2023-10      154     0      0      6
+2023-11      390     0      0     77
+2023-12      726     7      0    193
+2024-01      388     0      0     65
+2024-02      921    12      1     86
+2024-03      400     0      0     27
+2024-04      534     4      1     32
+2024-05      504   183    182     26
+quiet crossings in 2024-05: 182 windows, first 2024-05-16 19:10:00, last 2024-05-25 23:16:00, days 10
+days with the most quiet crossings:        day  windows  over  quiet_over  steps
+2024-05-23       36    36          36      0
+2024-05-24       34    34          33      0
+2024-05-25       43    28          28      5
+2024-05-18       32    21          21      4
+2024-05-22       23    21          21      0
+2024-05-19       26    18          18      0
+2024-05-21       40    17          17      0
+2024-05-20       38     4           4      4
+steps within 3 days either side of the cluster: 23  steps over the whole period: 964
+last rec 2 window 2024-05-25 23:16:00
+# M8 band shape (per-band median over minutes − median of all window cells, median in dB)
+                         group    n  31.6  39.8  50.1  63.1  79.4  100  125.9  158.5  199.5  251.2  316.2  398.1  501.2  631  794.3  1000  1258.9  1584.9  1995.3  2511.9  3162.3  3981.1  5011.9  6309.6  7943.3
+     rec2 quiet over (2024-05)  182   5.1   4.4   3.7   3.0   2.3  1.8    1.2    0.9    0.6    0.3    0.1   -0.1   -0.2 -0.3   -0.3  -0.4    -0.4    -0.4    -0.4    -0.5    -0.4    -0.2    -0.6    -0.9    -0.9
+rec2 quiet over (other months)    2   7.2   4.6   2.3   0.8  -0.6 -0.1    0.1    0.3   -1.5   -2.6   -2.6   -1.2    3.6  4.2    0.9   1.0     2.1     1.8    -0.1     0.3    -1.5    -2.4    -4.7    -7.6    -9.8
+  rec2 not over (other months) 7434  16.1  12.9  10.2   8.4   7.0  7.0    7.2    6.0    4.9    3.9    4.1    2.1    0.1 -2.0   -4.6  -5.7    -6.2    -6.6    -6.3    -5.6    -7.8    -8.2    -9.6   -11.9   -13.9
+       rec2 not over (2024-05)  321  20.2  18.2  15.7  14.7  14.0 12.7   14.2   13.7   10.8    5.5    1.2   -0.3    0.0 -3.5   -4.4  -5.6    -4.1    -2.5    -1.9    -1.4    -2.1    -2.5    -3.9    -6.2    -8.3
+              rec0/1 lift over  291   9.8   7.3   5.2   4.9   3.3  3.4    2.5    2.2    1.8    1.5    1.3    0.0   -1.0 -2.6   -3.7  -4.7    -4.9    -4.7    -4.5    -4.8    -5.2    -5.3    -6.9    -9.6   -11.1
+                Fish Hoek over   14   4.5   2.0   0.8  -1.1   1.5  1.7    1.7    2.6    3.3    4.8    2.8    1.8    1.2  0.0   -0.7  -1.2    -2.2    -2.6    -2.2    -2.2    -2.4    -2.0    -3.0    -5.0    -6.2
+            Fish Hoek not over  534   4.9   5.0   3.6   1.5   3.3  4.8    4.9    3.8    4.2    4.5    2.4    0.5   -1.4 -3.5   -4.9  -5.4    -4.8    -4.0    -2.4    -1.2    -0.9     0.2    -0.3    -2.1    -3.6

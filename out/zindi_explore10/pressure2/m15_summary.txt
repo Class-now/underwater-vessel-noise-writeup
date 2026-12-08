@@ -1,0 +1,169 @@
+# M15 recount (pre = before S, should match v3.5 / post = after S)
+T_match: the synthetic pool has no background window ids, so it cannot be re-matched → the threshold stays as matched before the screen
+  id                                                              sentence                                                          pre                                                         post
+ N01                                        4 Material: windows on the map                                                        73755                                                        73473
+ N02                                             4 Quantity: all crossings                                                          641                                                          452
+ N03                                               4 Quantity: lift-backed                                                          416                                                          411
+ N04                                                     4 Quantity: quiet                                                          201                                                           19
+ N05                                                   4 Quantity: between                                                           24                                                           22
+ N06                                 Summary 3: quiet share of crossings %                                                       31.357                                                        4.204
+ N07                                       4 Quantity: quiet on recorder 2                                                          184                                                            2
+ N08                                      Reading 3: RB lift lower bound ‰                                                       12.534                                                        12.47
+ N09                             Reading 3: others' lift upper bound max ‰                                                         1.97                                                        1.971
+ N10                                         Reading 3: RB at T_1% lower ‰                                                        5.089                                                         5.12
+ N11                                 Reading 3: others at T_1% upper max ‰                                                        2.964                                                        2.965
+ N12                                         Summary 3: others' lift ‰ max                                                        1.307                                                        1.307
+ N13                                            line (i) RB above the rest                                                         True                                                         True
+ N14                           Two kinds: lift remaining after averaging %                                                        1.202                                                        0.973
+ N15                           Two kinds: lift remaining after shuffling %                                                        68.75                                                       69.343
+ N16                          Two kinds: quiet remaining after averaging %                                                       22.886                                                          0.0
+ N17                          Two kinds: quiet remaining after shuffling %                                                       93.532                                                       31.579
+ N18                                            line (iv) quiet count < 30                                                        False                                                         True
+ N19                                     Shape table: passage-like windows                                                         2144                                                         2135
+ N20                                   Shape table: passage-like outside ‰                                                       26.586                                                        26.23
+ N21                                    Shape table: passage-like inside ‰                                                        0.622                                                        0.625
+ N22                                    Shape table: passage-like energy ‰                                                      274.254                                                      273.068
+ N23                                             Shape table: step windows                                                         7988                                                         7965
+ N24                                           Shape table: step outside ‰                                                       27.666                                                       27.621
+ N25                                            Shape table: step inside ‰                                                        1.322                                                        1.326
+ N26                                            Shape table: step energy ‰                                                      568.478                                                      567.357
+ N27                                        Shape table: reference windows                                                        22773                                                        22682
+ N28                                      Shape table: reference outside ‰                                                        2.986                                                        0.485
+ N29                                       Shape text: reference crossings                                                           68                                                           11
+ N30                  Shape text: reference crossings that are rec 2 quiet                                                           58                                                            1
+ N31                                   Shape text: passage/reference ratio                                                        8.904                                                       54.085
+ N32                                     line (ii) passage/reference >= 10                                                        False                                                         True
+ N33                                   Shape text: passage-like crossing %                                                        2.659                                                        2.623
+ N34 Summary 2 / Reading 1: passage-like flagged outside on seen recorders                                                           36                                                           36
+ N35                    Summary 2 / Reading 1: of which flagged by final A                                                            1                                                            1
+ N36                              Reading 1: windows of the nine recorders                                                        57908                                                        57648
+ N37                                      Reading 1: all crossings outside                                                          432                                                          247
+ N38                                       Reading 1: all crossings inside                                                           10                                                           10
+ N39                                               Reading 1: lift outside                                                          235                                                          233
+ N40                                                Reading 1: lift inside                                                            9                                                            9
+ N41                                                  Reading 1: lift fold                                                       26.111                                                       25.889
+ N42                                              Reading 1: quiet outside                                                          188                                                            6
+ N43                                               Reading 1: quiet inside                                                            0                                                            0
+ N44                                             Reading 2: unused windows                                                         8900                                                         8763
+ N45                                        Reading 2: unused removed by S                                                            0                                                          137
+ N46                                        Reading 2: final A on unused ‰                                                        1.124                                                        1.141
+ N47                                                      Reading 2: lower                                                        0.566                                                        0.582
+ N48                                                      Reading 2: upper                                                         1.71                                                        1.745
+ N49                                          Reading 2: final A on used ‰                                                        0.224                                                        0.226
+ N50                                   Reading 2: unseen model on unused ‰                                                       18.427                                                        9.243
+ N51                                           Reading 2: unused/used fold                                                         5.01                                                        5.056
+ N52                                              Reading 2: unused/unseen                                                        0.061                                                        0.123
+ N53                                 Reading 4: median excess crossings dB                                                        12.21                                                       15.237
+ N54                                      Reading 4: median excess rest dB                                                        3.527                                                        3.521
+ N55                                                        Reading 4: AUC                                                        0.685                                                        0.887
+ N56                                           Reading 4: AUC Richards Bay                                                        0.602                                                        0.854
+ N57                                   Reading 4: top 1% excess crossing %                                                        2.439                                                        2.857
+ N58                                                   line (iii) AUC band                                                          mid                                                        ge0.8
+ N59                                                 line (iii) top1 < 20%                                                         True                                                         True
+ N60                              Reading 4: energy line ‰ of real windows                                                      103.125                                                      102.895
+ N61                              Reading 4 / Summary 3: energy/model fold                                                       11.866                                                       16.726
+ N62                                          Reading 4: Spearman stations                                                        0.714                                                        0.786
+ N63                                       App B: RB lift crossings seed 1                                                          349                                                          346
+ N64                                       App B: RB lift crossings seed 2                                                          372                                                          369
+ N65                     S5 / Reading 3: shared lift crossings % of seed 1                                                       58.453                                                       58.092
+ N66                     S5 / Reading 3: shared lift crossings % of seed 2                                                       54.839                                                       54.472
+ N67                                           Reading 3: second seed RB ‰                                                         15.5                                                       15.543
+ N68                                          Reading 3: second seed lower                                                       13.301                                                       13.243
+ N69                                          Reading 3: second seed upper                                                       17.773                                                       17.839
+ N70                                        Reading 3: rec 0 lift ‰ seed 1                                                       22.375                                                       22.019
+ N71                                        Reading 3: rec 0 lift ‰ seed 2                                                       22.375                                                       22.019
+ N72                                                             m5_seen_n                                                           10                                                           10
+ N73                                                           m5_unseen_n                                                          164                                                           81
+ N74                                                          m5_unseen_lo                                                       13.001                                                        7.397
+ N75                                                          m5_unseen_hi                                                       24.042                                                       11.146
+ N76                                                             m5_used_n                                                            9                                                            9
+ N77                                                       m5_used_windows                                                        40133                                                        39875
+ N78                                                            m5_verdict                                                 undetermined                                                 undetermined
+ N79                                                     rb_rec0_peak_hour                                                            7                                                            7
+ N80                                                     rb_rec1_peak_hour                                                            9                                                            9
+ N81                                                     rb_rec2_peak_hour                                                            6                                                            6
+ N82                                                       rec0_all_pm_map                                                       23.875                                                       23.521
+ N83                                               rec0_all_pm_cnn2mix_out                                                       10.125                                                        9.884
+ N84                                                             order_3_6 Richards Bay,Saldhana Bay,Durban,St Croix Island,Bird Island Richards Bay,Saldhana Bay,Durban,St Croix Island,Bird Island
+ N85                                                             order_4_8 Richards Bay,Saldhana Bay,St Croix Island,Durban,Bird Island Richards Bay,Saldhana Bay,St Croix Island,Durban,Bird Island
+ N86                                                     seed2_rec0_all_s0                                                       23.875                                                       23.521
+ N87                                                  seed2_rec0_all_s0_lo                                                       18.842                                                       18.665
+ N88                                                  seed2_rec0_all_s0_hi                                                       29.138                                                       28.573
+ N89                                                     seed2_rec0_all_s1                                                         24.5                                                       24.146
+ N90                                                  seed2_rec0_all_s1_lo                                                       19.396                                                       19.204
+ N91                                                  seed2_rec0_all_s1_hi                                                       30.269                                                       29.676
+ N92                                                       seed2_rec0_both                                                          111                                                          108
+ N93                                                     seed2_rec1_all_s0                                                       14.375                                                       14.475
+ N94                                                  seed2_rec1_all_s0_lo                                                       10.898                                                       10.988
+ N95                                                  seed2_rec1_all_s0_hi                                                       18.007                                                       18.143
+ N96                                                     seed2_rec1_all_s1                                                         18.0                                                       18.125
+ N97                                                  seed2_rec1_all_s1_lo                                                       13.902                                                       13.992
+ N98                                                  seed2_rec1_all_s1_hi                                                       21.887                                                       22.034
+ N99                                                       seed2_rec1_both                                                           72                                                           72
+N100                                                     seed2_rec2_all_s0                                                       30.625                                                        7.947
+N101                                                  seed2_rec2_all_s0_lo                                                        17.74                                                        6.042
+N102                                                  seed2_rec2_all_s0_hi                                                        45.45                                                       10.107
+N103                                                     seed2_rec2_all_s1                                                        29.75                                                        7.049
+N104                                                  seed2_rec2_all_s1_lo                                                       16.795                                                        5.493
+N105                                                  seed2_rec2_all_s1_hi                                                       44.373                                                        8.821
+N106                                                       seed2_rec2_both                                                          212                                                           29
+N107                                                        seed2_quiet_s0                                                          186                                                            4
+N108                                                        seed2_quiet_s1                                                          194                                                           12
+N109                                                      seed2_quiet_both                                                          185                                                            3
+N110                                                          seed2_all_s0                                                          551                                                          365
+N111                                                          seed2_all_s1                                                          578                                                          392
+N112                                                     seed2_lift_both_n                                                          204                                                          201
+N113                                                          rec2_quiet_n                                                          184                                                            2
+N114                                                           rec2_over_n                                                          245                                                           62
+N115                                                         rec2_quiet_pm                                                         23.0                                                        0.256
+N116                                                         rec2_quiet_lo                                                       10.001                                                          0.0
+N117                                                         rec2_quiet_hi                                                       37.253                                                        0.632
+N118                                                         fishhoek_over                                                           14                                                           13
+N119                                                        fishhoek_quiet                                                           10                                                           10
+N120                                                     fishhoek_quiet_pm                                                       18.248                                                       18.692
+N121                                                             m9_lift_n                                                          416                                                          411
+N122                                                        m9_lift_flat_n                                                            5                                                            4
+N123                                                        m9_lift_perm_n                                                          286                                                          285
+N124                                                            m9_quiet_n                                                          201                                                           19
+N125                                                       m9_quiet_flat_n                                                           46                                                            0
+N126                                                       m9_quiet_perm_n                                                          188                                                            6
+N127                                                     reference_out_low                                                           57                                                            0
+N128                                                    reference_out_notS                                                           57                                                            0
+N129                                                        quiet_over_low                                                          182                                                            0
+# Table 1 (after S)
+view              site  windows  days  all_pm  all_lo  all_hi  all_n  lift_pm  lift_lo  lift_hi  lift_n  quiet_n  weak_n  lift1_pm  lift1_lo  lift1_hi  inside_pm  inside_n  energy_pm  model_pm
+   S    1 Richards Bay    23740   743   15.37   13.17   17.69    365    14.57    12.47    16.87     346        4      15      6.40      5.12      7.71       0.57         9     183.11     15.37
+   S      10 Sea Point      454     3    0.00    0.00    0.00      0     0.00     0.00     0.00       0        0       0      0.00      0.00      0.00       0.00         0      52.86      0.00
+   S   13 Saldhana Bay    15297   103    1.50    0.85    2.22     23     1.31     0.67     1.97      20        2       1      2.09      1.23      2.96       0.00         0     114.53      1.50
+   S          2 Durban     5576    31    1.08    0.36    1.95      6     1.08     0.36     1.95       6        0       0      1.79      0.91      2.85       0.18         1      73.35      1.08
+   S     4 Bird Island     5876    66    0.17    0.00    0.50      1     0.00     0.00     0.00       0        1       0      0.00      0.00      0.00       0.00         0      24.17      0.17
+   S 5 St Croix Island    21574   291    1.07    0.61    1.60     23     0.83     0.43     1.33      18        2       3      1.81      1.21      2.49       0.00         0      28.00      1.07
+   S      7 St_Francis      421   134   49.88   31.78   70.26     21    49.88    31.78    70.26      21        0       0      2.38      0.00      7.04       0.00         0     581.95     49.88
+   S       9 Fish Hoek      535     4   24.30    0.00   48.31     13     0.00     0.00     0.00       0       10       3      0.00      0.00      0.00        NaN         0      69.16     24.30
+# low-state windows (rec 2; seed1/2 = the model that never saw the recorder; inside = seen as background by final A, 1 seed, cnn2_mix; flat/perm = M9)
+   part  windows  seed1_over  seed2_over  inside_windows  inside_over  inside_mean_s  flat_over  perm_over  quiet  lift
+   full      183         183         183             183            0       0.008465         47        183    182     0
+partial       14           0           0              14            0       0.004766          0          1      0    14
+# quiet crossings by recorder (after S)
+             site  rec  windows  over  lift  quiet view
+   1 Richards Bay    0     7993   188   176      1    S
+   1 Richards Bay    1     7945   115   112      1    S
+   1 Richards Bay    2     7802    62    58      2    S
+     10 Sea Point    9      454     0     0      0    S
+  13 Saldhana Bay    8     7297     4     2      2    S
+  13 Saldhana Bay   10     8000    19    18      0    S
+         2 Durban    3     5576     6     6      0    S
+    4 Bird Island    4     5743     1     0      1    S
+    4 Bird Island    5      133     0     0      0    S
+5 St Croix Island    4     5579     6     4      2    S
+5 St Croix Island    5     7995    14    13      0    S
+5 St Croix Island    6     8000     3     1      0    S
+     7 St_Francis    7      421    21    21      0    S
+      9 Fish Hoek    8      535    13     0     10    S
+# lines re-applied (before → after)
+  line_i_rb_above: True → True 
+  line_ii_10fold: False → True (side changed)
+  line_iii_auc: mid → ge0.8 (side changed)
+  line_iii_top1_lt20: True → True 
+  line_iv_quiet_lt30: False → True (side changed)
+  ranked_sites: 1 Richards Bay,13 Saldhana Bay,2 Durban,4 Bird Island,5 St Croix Island → 1 Richards Bay,13 Saldhana Bay,2 Durban,4 Bird Island,5 St Croix Island 

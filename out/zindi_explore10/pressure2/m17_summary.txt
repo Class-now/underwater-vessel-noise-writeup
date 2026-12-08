@@ -1,0 +1,74 @@
+M17 (after S, lift-backed crossings, ranked stations): 1 Richards Bay, 13 Saldhana Bay, 2 Durban, 4 Bird Island, 5 St Croix Island
+
+(a) days
+             site  rec  windows  rec_days  crossing_days  crossings  top5_days  top5_share_pct
+   1 Richards Bay    0     7993       372             96        176         19            47.2
+   1 Richards Bay    1     7945       123             43        112          7            34.8
+   1 Richards Bay    2     7802       248             40         58         13            51.7
+  13 Saldhana Bay    8     7297        49              2          2          3           100.0
+  13 Saldhana Bay   10     8000        54              9         18          3            44.4
+         2 Durban    3     5576        31              5          6          2            50.0
+    4 Bird Island    4     5743        65              0          0          4             NaN
+    4 Bird Island    5      133         1              0          0          1             NaN
+5 St Croix Island    4     5579        62              3          4          4           100.0
+5 St Croix Island    5     7995       132              8         13          7            92.3
+5 St Croix Island    6     8000        97              1          1          5           100.0
+
+(a) Richards Bay busiest 5% of days
+          site  rec        day  crossings  windows  band_sum_median_db
+1 Richards Bay    0 2019-09-22         11       28           56.671133
+1 Richards Bay    0 2019-10-05         10       16           55.433131
+1 Richards Bay    0 2019-10-04         10       32           51.680873
+1 Richards Bay    0 2019-09-21          5       25           53.058650
+1 Richards Bay    0 2019-10-03          5       32           50.332232
+1 Richards Bay    0 2017-06-01          4       21           69.863224
+1 Richards Bay    0 2019-05-28          3       34           74.158365
+1 Richards Bay    0 2019-06-01          3       33           69.959256
+1 Richards Bay    0 2019-05-07          3       18           67.099967
+1 Richards Bay    0 2019-02-15          3       17           67.865745
+1 Richards Bay    0 2019-06-03          3       30           76.761738
+1 Richards Bay    0 2019-07-02          3       25           69.785427
+1 Richards Bay    0 2018-12-30          3       27           69.523868
+1 Richards Bay    0 2018-04-04          3       24           68.827142
+1 Richards Bay    0 2018-01-25          3       28           82.076923
+1 Richards Bay    0 2019-10-02          3       26           50.734680
+1 Richards Bay    0 2019-10-01          3       35           50.448041
+1 Richards Bay    0 2018-05-08          3       25           66.213387
+1 Richards Bay    0 2019-06-09          2       27           68.963977
+1 Richards Bay    1 2021-01-21          8       84           85.755706
+1 Richards Bay    1 2021-07-17          8       76           87.370736
+1 Richards Bay    1 2021-01-08          5       83           85.734658
+1 Richards Bay    1 2021-07-20          5       75           90.542871
+1 Richards Bay    1 2021-04-06          5       67           83.649616
+1 Richards Bay    1 2021-01-20          4       87           86.645541
+1 Richards Bay    1 2020-10-02          4       94           85.024392
+1 Richards Bay    2 2023-06-26          4       37           86.601364
+1 Richards Bay    2 2023-07-23          3       38           92.341517
+1 Richards Bay    2 2023-08-11          3       32           93.910099
+1 Richards Bay    2 2022-10-22          2       32           90.396733
+1 Richards Bay    2 2023-07-02          2       31           91.403393
+1 Richards Bay    2 2023-04-05          2       37           85.189101
+1 Richards Bay    2 2023-08-21          2       34           92.684133
+1 Richards Bay    2 2023-07-27          2       40           93.110996
+1 Richards Bay    2 2024-02-15          2       42           91.198041
+1 Richards Bay    2 2024-02-06          2       34           89.135664
+1 Richards Bay    2 2024-02-20          2       29           88.143579
+1 Richards Bay    2 2024-02-18          2       32           88.795797
+1 Richards Bay    2 2023-12-19          2       44           93.062100
+
+(b)/(c) June-November against December-May
+             site  rec  win_jun_nov  win_dec_may  lift_jun_nov  lift_dec_may  countable    R  R_lo  R_hi  R_passby  R_passby_lo  R_passby_hi
+   1 Richards Bay    0         4621         3372           116            60       True 1.41  0.96  2.09      0.77         0.65         0.91
+   1 Richards Bay    1         3880         4065            56            56       True 1.05  0.64  1.74      0.64         0.53         0.77
+   1 Richards Bay    2         3598         4204            31            27       True 1.34  0.75  2.28      1.72         1.37         2.17
+  13 Saldhana Bay    8            0         7297             0             2      False  NaN   NaN   NaN       NaN          NaN          NaN
+  13 Saldhana Bay   10            0         8000             0            18      False  NaN   NaN   NaN       NaN          NaN          NaN
+         2 Durban    3         4538         1038             4             2       True 0.46  0.10   NaN      2.21         1.13         7.68
+    4 Bird Island    4         3277         2466             0             0       True  NaN   NaN   NaN      5.04         2.34        13.73
+    4 Bird Island    5          133            0             0             0      False  NaN   NaN   NaN       inf          NaN          NaN
+5 St Croix Island    4         4085         1494             4             0       True  inf   NaN   NaN      0.78         0.49         1.34
+5 St Croix Island    5         3770         4225             3            10       True 0.34  0.05  1.24      1.48         1.05         2.11
+5 St Croix Island    6         5687         2313             1             0       True  inf   NaN   NaN      1.08         0.80         1.49
+
+line (a): max RB top-5% share 51.7% -> concentrated
+line (b): RB countable recorders [0, 1, 2], interval above 2: 0, below 0.5: 0; all countable recorders inside 0.5-2: False -> other

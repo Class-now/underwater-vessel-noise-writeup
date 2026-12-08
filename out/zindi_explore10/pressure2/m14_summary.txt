@@ -1,0 +1,57 @@
+(a) good-minute rule in sa_windows.py: good = np.isfinite(x).all(1) & (x > 0).all(1) & (x < 200).all(1) & (g["dur"].to_numpy() >= 50)
+(a) uses the qc_ columns: False
+windows whose minutes were all found in the original rows: 73755/73755
+(c)(d) per recorder:
+ rec                                 recorder              site  good_min  bb_median  gap_lo  gap_hi  below_gap  low_state  low_min  episodes            first             last  spread_false_pct  duration_false_pct  finite_false_pct  band_diff_min  band_diff_max  shape_low  shape_norm
+   0 201383949_Richards_Bay_201383949.1.24000    1 Richards Bay    486033       70.5     NaN     NaN          0      False        0         0              NaN              NaN             0.004               0.026               0.0            NaN            NaN        NaN         NaN
+   1           5708_Richards_Bay_5708.1.24000    1 Richards Bay    157379       86.3     NaN     NaN          0      False        0         0              NaN              NaN             0.000               0.175               0.0            NaN            NaN        NaN         NaN
+   2           7005_Richards_Bay_7005.1.24000    1 Richards Bay    341835       91.1    49.0    56.0       7972       True     7972        25 2024-05-16T01:25 2024-05-25T23:59             1.194               0.000               0.0          -58.9          -36.0        6.0        28.9
+   3                  8230_ST600_8230.1.48000          2 Durban     44640       82.5     NaN     NaN          0      False        0         0              NaN              NaN             0.000               0.000               0.0            NaN            NaN        NaN         NaN
+   3                  8230_ST600_8230.1.48000       6 Riy_Banks      4121       92.8     NaN     NaN          0      False        0         0              NaN              NaN             0.000               0.000               0.0            NaN            NaN        NaN         NaN
+   4         URN.BirdIsland.2022_6509.1.24000     4 Bird Island     46440      101.9     NaN     NaN          0      False        0         0              NaN              NaN             0.000               0.000               0.0            NaN            NaN        NaN         NaN
+   4         URN.BirdIsland.2022_6509.1.24000 5 St Croix Island     45129       98.8     NaN     NaN          0      False        0         0              NaN              NaN             0.002               0.000               0.0            NaN            NaN        NaN         NaN
+   5                    URN_8321_8321.1.12000     4 Bird Island      1080       62.4     NaN     NaN          0      False        0         0              NaN              NaN             0.000               0.000               0.0            NaN            NaN        NaN         NaN
+   5                    URN_8321_8321.1.12000 5 St Croix Island    135397       82.6     NaN     NaN          0      False        0         0              NaN              NaN             0.001               0.002               0.0            NaN            NaN        NaN         NaN
+   6            URN.StCroix.2022_6509.1.24000 5 St Croix Island     70064       96.9     NaN     NaN          0      False        0         0              NaN              NaN             0.000               0.000               0.0            NaN            NaN        NaN         NaN
+   7         SM2M_Cape_StFrancis_SM2M.1.48000      7 St_Francis    169487       98.7     NaN     NaN          0      False        0         0              NaN              NaN             0.026               0.000               0.0            NaN            NaN        NaN         NaN
+   8                ST300_5344_ST5344.1.96000       9 Fish Hoek      4503       78.7     NaN     NaN          0      False        0         0              NaN              NaN             0.466               0.000               0.0            NaN            NaN        NaN         NaN
+   8                ST300_5344_ST5344.1.96000   13 Saldhana Bay     60908       72.8     NaN     NaN          0      False        0         0              NaN              NaN             0.003               0.000               0.0            NaN            NaN        NaN         NaN
+   9      ST300_201650217_ST201650217.1.96000       9 Fish Hoek     48250       74.1     NaN     NaN          0      False        0         0              NaN              NaN             0.104               0.000               0.0            NaN            NaN        NaN         NaN
+   9      ST300_201650217_ST201650217.1.96000      10 Sea Point      3660       65.2     NaN     NaN          0      False        0         0              NaN              NaN             0.000               0.000               0.0            NaN            NaN        NaN         NaN
+  10            ST500_5350_ST500_5350.1.48000   13 Saldhana Bay     73797       74.9     NaN     NaN          0      False        0         0              NaN              NaN             0.000               0.001               0.0            NaN            NaN        NaN         NaN
+(c) rule L low minutes on rec 2: 7972 (M12b: 7,972); minutes with band sum < 52 dB: 7972
+(b) rec 2 good minutes, low state × qc_25band_spread_ge6:
+spread_ge6  False   True 
+low                      
+False           0  333863
+True         4080    3892
+(b) c = share of low minutes with the spread indicator false 0.5118 (4080/7972); false share in normal minutes 0.00000
+(b) line: in between → catches only 51%
+(f) rec 2 low-state episodes: 25; of 49 boundaries (those at the last minute not counted), aligned with a source-file boundary: 0 (0.000)
+(f) for reference: of 79 switches between consecutive 1-minute rows, share at a source-file boundary 0.000
+(f) line: under 10% → the state switches in the middle of files
+(f) file_kind: low minutes {'MinRes': 7972} / normal minutes in the same period {'MinRes': 5865}
+(f) file-name pattern: low minutes {'7005_Richards_Bay_7005.1.24000_D_DAILY_DECIIDEC_MinRes.csv': 7972} / normal minutes in the same period {'7005_Richards_Bay_7005.1.24000_D_DAILY_DECIIDEC_MinRes.csv': 5865}
+(f) sample_rate_hz: low minutes {24000: 7972} / normal minutes in the same period {24000: 5865}
+(f) dur: low minutes {'mean': 60.0, 'min': 60.0, 'max': 60.0} / normal {'mean': 60.0, 'min': 60.0, 'max': 60.0}
+(f) source files with low minutes: 10, of which also containing normal minutes: 8
+(e) per station (removed = windows removed by S, reasons overlap; *_over_in_S = v3.5 crossings that remain after S):
+             site  windows     kept removed removed_pct spread duration finite    low lift_over_in_S lift_over_out_S weak_over_in_S weak_over_out_S quiet_over_in_S quiet_over_out_S
+   1 Richards Bay    24000    23740     260        1.08    183       60      0    197            346               3             15               1               4              182
+     10 Sea Point      454      454       0         0.0      0        0      0      0              0               0              0               0               0                0
+  13 Saldhana Bay    15299    15297       2        0.01      2        0      0      0             20               0              1               0               2                0
+         2 Durban     5576     5576       0         0.0      0        0      0      0              6               0              0               0               0                0
+    4 Bird Island     5876     5876       0         0.0      0        0      0      0              0               0              0               0               1                0
+5 St Croix Island    21581    21574       7        0.03      7        0      0      0             18               2              3               0               2                0
+     7 St_Francis      421      421       0         0.0      0        0      0      0             21               0              0               0               0                0
+      9 Fish Hoek      548      535      13        2.37     13        0      0      0              0               0              3               1              10                0
+              all  73755.0  73473.0   282.0        0.38  205.0     60.0    0.0  197.0          411.0             5.0           22.0             2.0            19.0            182.0
+(e) after S: 73473 windows (removed 282). Of the 641 v3.5 crossings, remaining after S: 452
+   lift: crossings 416 → after S 411
+   weak: crossings 24 → after S 22
+   quiet: crossings 201 → after S 19
+(e) rec 2: low in all 15 minutes 183 windows, partly low 14 windows
+(e) windows outside rec 2 containing low-state minutes: 0
+ranked stations (5,000 windows or more): ['1 Richards Bay', '13 Saldhana Bay', '2 Durban', '4 Bird Island', '5 St Croix Island']
+stop line: at all 5 stations S removes 30% of the windows or less → {'1 Richards Bay': 1.08, '13 Saldhana Bay': 0.01, '2 Durban': 0.0, '4 Bird Island': 0.0, '5 St Croix Island': 0.03}
+windows after S (below 5,000: not ranked): {'1 Richards Bay': 23740, '10 Sea Point': 454, '13 Saldhana Bay': 15297, '2 Durban': 5576, '4 Bird Island': 5876, '5 St Croix Island': 21574, '7 St_Francis': 421, '9 Fish Hoek': 535}

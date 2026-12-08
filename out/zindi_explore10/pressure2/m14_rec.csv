@@ -1,0 +1,17 @@
+rec,recorder,site,good_min,bb_median,gap_lo,gap_hi,below_gap,low_state,low_min,episodes,first,last,spread_false_pct,duration_false_pct,finite_false_pct,band_diff_min,band_diff_max,shape_low,shape_norm
+0,201383949_Richards_Bay_201383949.1.24000,1 Richards Bay,486033,70.5,,,0,False,0,0,,,0.004,0.026,0.0,,,,
+1,5708_Richards_Bay_5708.1.24000,1 Richards Bay,157379,86.3,,,0,False,0,0,,,0.0,0.175,0.0,,,,
+2,7005_Richards_Bay_7005.1.24000,1 Richards Bay,341835,91.1,49.0,56.0,7972,True,7972,25,2024-05-16T01:25,2024-05-25T23:59,1.194,0.0,0.0,-58.9,-36.0,6.0,28.9
+3,8230_ST600_8230.1.48000,2 Durban,44640,82.5,,,0,False,0,0,,,0.0,0.0,0.0,,,,
+3,8230_ST600_8230.1.48000,6 Riy_Banks,4121,92.8,,,0,False,0,0,,,0.0,0.0,0.0,,,,
+4,URN.BirdIsland.2022_6509.1.24000,4 Bird Island,46440,101.9,,,0,False,0,0,,,0.0,0.0,0.0,,,,
+4,URN.BirdIsland.2022_6509.1.24000,5 St Croix Island,45129,98.8,,,0,False,0,0,,,0.002,0.0,0.0,,,,
+5,URN_8321_8321.1.12000,4 Bird Island,1080,62.4,,,0,False,0,0,,,0.0,0.0,0.0,,,,
+5,URN_8321_8321.1.12000,5 St Croix Island,135397,82.6,,,0,False,0,0,,,0.001,0.002,0.0,,,,
+6,URN.StCroix.2022_6509.1.24000,5 St Croix Island,70064,96.9,,,0,False,0,0,,,0.0,0.0,0.0,,,,
+7,SM2M_Cape_StFrancis_SM2M.1.48000,7 St_Francis,169487,98.7,,,0,False,0,0,,,0.026,0.0,0.0,,,,
+8,ST300_5344_ST5344.1.96000,9 Fish Hoek,4503,78.7,,,0,False,0,0,,,0.466,0.0,0.0,,,,
+8,ST300_5344_ST5344.1.96000,13 Saldhana Bay,60908,72.8,,,0,False,0,0,,,0.003,0.0,0.0,,,,
+9,ST300_201650217_ST201650217.1.96000,9 Fish Hoek,48250,74.1,,,0,False,0,0,,,0.104,0.0,0.0,,,,
+9,ST300_201650217_ST201650217.1.96000,10 Sea Point,3660,65.2,,,0,False,0,0,,,0.0,0.0,0.0,,,,
+10,ST500_5350_ST500_5350.1.48000,13 Saldhana Bay,73797,74.9,,,0,False,0,0,,,0.0,0.001,0.0,,,,

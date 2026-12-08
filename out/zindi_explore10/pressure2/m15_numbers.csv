@@ -1,0 +1,453 @@
+id,key,sentence,pre,post,changed
+N01,windows,4 Material: windows on the map,73755,73473,True
+N02,over_all,4 Quantity: all crossings,641,452,True
+N03,over_lift,4 Quantity: lift-backed,416,411,True
+N04,over_quiet,4 Quantity: quiet,201,19,True
+N05,over_weak,4 Quantity: between,24,22,True
+N06,quiet_frac_pct,Summary 3: quiet share of crossings %,31.357,4.204,True
+N07,quiet_on_rec2,4 Quantity: quiet on recorder 2,184,2,True
+N08,rb_lift_lo,Reading 3: RB lift lower bound ‰,12.534,12.47,True
+N09,others_lift_hi_max,Reading 3: others' lift upper bound max ‰,1.97,1.971,True
+N10,rb_lift1_lo,Reading 3: RB at T_1% lower ‰,5.089,5.12,True
+N11,others_lift1_hi_max,Reading 3: others at T_1% upper max ‰,2.964,2.965,True
+N12,others_lift_pm_max,Summary 3: others' lift ‰ max,1.307,1.307,True
+N13,line_i_rb_above,line (i) RB above the rest,True,True,False
+N14,m9_lift_flat_pct,Two kinds: lift remaining after averaging %,1.202,0.973,True
+N15,m9_lift_perm_pct,Two kinds: lift remaining after shuffling %,68.75,69.343,True
+N16,m9_quiet_flat_pct,Two kinds: quiet remaining after averaging %,22.886,0.0,True
+N17,m9_quiet_perm_pct,Two kinds: quiet remaining after shuffling %,93.532,31.579,True
+N18,line_iv_quiet_lt30,line (iv) quiet count < 30,False,True,True
+N19,passby_windows,Shape table: passage-like windows,2144,2135,True
+N20,passby_out_pm,Shape table: passage-like outside ‰,26.586,26.23,True
+N21,passby_in_pm,Shape table: passage-like inside ‰,0.622,0.625,True
+N22,passby_energy_pm,Shape table: passage-like energy ‰,274.254,273.068,True
+N23,step_windows,Shape table: step windows,7988,7965,True
+N24,step_out_pm,Shape table: step outside ‰,27.666,27.621,True
+N25,step_in_pm,Shape table: step inside ‰,1.322,1.326,True
+N26,step_energy_pm,Shape table: step energy ‰,568.478,567.357,True
+N27,reference_windows,Shape table: reference windows,22773,22682,True
+N28,reference_out_pm,Shape table: reference outside ‰,2.986,0.485,True
+N29,reference_out_n,Shape text: reference crossings,68,11,True
+N30,reference_out_quiet_rec2,Shape text: reference crossings that are rec 2 quiet,58,1,True
+N31,passby_over_ref,Shape text: passage/reference ratio,8.904,54.085,True
+N32,line_ii_10fold,line (ii) passage/reference >= 10,False,True,True
+N33,passby_cross_pct,Shape text: passage-like crossing %,2.659,2.623,True
+N34,passby_out_and_seen,Summary 2 / Reading 1: passage-like flagged outside on seen recorders,36,36,False
+N35,passby_out_and_in,Summary 2 / Reading 1: of which flagged by final A,1,1,False
+N36,r1_all_windows,Reading 1: windows of the nine recorders,57908,57648,True
+N37,r1_all_out,Reading 1: all crossings outside,432,247,True
+N38,r1_all_in,Reading 1: all crossings inside,10,10,False
+N39,r1_lift_out,Reading 1: lift outside,235,233,True
+N40,r1_lift_in,Reading 1: lift inside,9,9,False
+N41,r1_lift_ratio,Reading 1: lift fold,26.111,25.889,True
+N42,r1_quiet_out,Reading 1: quiet outside,188,6,True
+N43,r1_quiet_in,Reading 1: quiet inside,0,0,False
+N44,m5_unused_windows,Reading 2: unused windows,8900,8763,True
+N45,m5_removed,Reading 2: unused removed by S,0,137,True
+N46,m5_seen_pm,Reading 2: final A on unused ‰,1.124,1.141,True
+N47,m5_seen_lo,Reading 2: lower,0.566,0.582,True
+N48,m5_seen_hi,Reading 2: upper,1.71,1.745,True
+N49,m5_used_pm,Reading 2: final A on used ‰,0.224,0.226,True
+N50,m5_unseen_pm,Reading 2: unseen model on unused ‰,18.427,9.243,True
+N51,m5_ratio_used,Reading 2: unused/used fold,5.01,5.056,True
+N52,m5_ratio_unseen,Reading 2: unused/unseen,0.061,0.123,True
+N53,r4_i_med_over,Reading 4: median excess crossings dB,12.21,15.237,True
+N54,r4_i_med_not,Reading 4: median excess rest dB,3.527,3.521,True
+N55,r4_auc,Reading 4: AUC,0.685,0.887,True
+N56,r4_auc_rb,Reading 4: AUC Richards Bay,0.602,0.854,True
+N57,r4_top1_over_pct,Reading 4: top 1% excess crossing %,2.439,2.857,True
+N58,line_iii_auc,line (iii) AUC band,mid,ge0.8,True
+N59,line_iii_top1_lt20,line (iii) top1 < 20%,True,True,False
+N60,r4_energy_pm,Reading 4: energy line ‰ of real windows,103.125,102.895,True
+N61,r4_energy_ratio,Reading 4 / Summary 3: energy/model fold,11.866,16.726,True
+N62,r4_spearman,Reading 4: Spearman stations,0.714,0.786,True
+N63,seed2_lift_s0,App B: RB lift crossings seed 1,349,346,True
+N64,seed2_lift_s1,App B: RB lift crossings seed 2,372,369,True
+N65,seed2_lift_shared_s0_pct,S5 / Reading 3: shared lift crossings % of seed 1,58.453,58.092,True
+N66,seed2_lift_shared_s1_pct,S5 / Reading 3: shared lift crossings % of seed 2,54.839,54.472,True
+N67,seed2_rb_lift_pm,Reading 3: second seed RB ‰,15.5,15.543,True
+N68,seed2_rb_lift_lo,Reading 3: second seed lower,13.301,13.243,True
+N69,seed2_rb_lift_hi,Reading 3: second seed upper,17.773,17.839,True
+N70,seed2_rec0_lift_pm_s0,Reading 3: rec 0 lift ‰ seed 1,22.375,22.019,True
+N71,seed2_rec0_lift_pm_s1,Reading 3: rec 0 lift ‰ seed 2,22.375,22.019,True
+N72,m5_seen_n,m5_seen_n,10,10,False
+N73,m5_unseen_n,m5_unseen_n,164,81,True
+N74,m5_unseen_lo,m5_unseen_lo,13.001,7.397,True
+N75,m5_unseen_hi,m5_unseen_hi,24.042,11.146,True
+N76,m5_used_n,m5_used_n,9,9,False
+N77,m5_used_windows,m5_used_windows,40133,39875,True
+N78,m5_verdict,m5_verdict,undetermined,undetermined,False
+N79,rb_rec0_peak_hour,rb_rec0_peak_hour,7,7,False
+N80,rb_rec1_peak_hour,rb_rec1_peak_hour,9,9,False
+N81,rb_rec2_peak_hour,rb_rec2_peak_hour,6,6,False
+N82,rec0_all_pm_map,rec0_all_pm_map,23.875,23.521,True
+N83,rec0_all_pm_cnn2mix_out,rec0_all_pm_cnn2mix_out,10.125,9.884,True
+N84,order_3_6,order_3_6,"Richards Bay,Saldhana Bay,Durban,St Croix Island,Bird Island","Richards Bay,Saldhana Bay,Durban,St Croix Island,Bird Island",False
+N85,order_4_8,order_4_8,"Richards Bay,Saldhana Bay,St Croix Island,Durban,Bird Island","Richards Bay,Saldhana Bay,St Croix Island,Durban,Bird Island",False
+N86,seed2_rec0_all_s0,seed2_rec0_all_s0,23.875,23.521,True
+N87,seed2_rec0_all_s0_lo,seed2_rec0_all_s0_lo,18.842,18.665,True
+N88,seed2_rec0_all_s0_hi,seed2_rec0_all_s0_hi,29.138,28.573,True
+N89,seed2_rec0_all_s1,seed2_rec0_all_s1,24.5,24.146,True
+N90,seed2_rec0_all_s1_lo,seed2_rec0_all_s1_lo,19.396,19.204,True
+N91,seed2_rec0_all_s1_hi,seed2_rec0_all_s1_hi,30.269,29.676,True
+N92,seed2_rec0_both,seed2_rec0_both,111,108,True
+N93,seed2_rec1_all_s0,seed2_rec1_all_s0,14.375,14.475,True
+N94,seed2_rec1_all_s0_lo,seed2_rec1_all_s0_lo,10.898,10.988,True
+N95,seed2_rec1_all_s0_hi,seed2_rec1_all_s0_hi,18.007,18.143,True
+N96,seed2_rec1_all_s1,seed2_rec1_all_s1,18.0,18.125,True
+N97,seed2_rec1_all_s1_lo,seed2_rec1_all_s1_lo,13.902,13.992,True
+N98,seed2_rec1_all_s1_hi,seed2_rec1_all_s1_hi,21.887,22.034,True
+N99,seed2_rec1_both,seed2_rec1_both,72,72,False
+N100,seed2_rec2_all_s0,seed2_rec2_all_s0,30.625,7.947,True
+N101,seed2_rec2_all_s0_lo,seed2_rec2_all_s0_lo,17.74,6.042,True
+N102,seed2_rec2_all_s0_hi,seed2_rec2_all_s0_hi,45.45,10.107,True
+N103,seed2_rec2_all_s1,seed2_rec2_all_s1,29.75,7.049,True
+N104,seed2_rec2_all_s1_lo,seed2_rec2_all_s1_lo,16.795,5.493,True
+N105,seed2_rec2_all_s1_hi,seed2_rec2_all_s1_hi,44.373,8.821,True
+N106,seed2_rec2_both,seed2_rec2_both,212,29,True
+N107,seed2_quiet_s0,seed2_quiet_s0,186,4,True
+N108,seed2_quiet_s1,seed2_quiet_s1,194,12,True
+N109,seed2_quiet_both,seed2_quiet_both,185,3,True
+N110,seed2_all_s0,seed2_all_s0,551,365,True
+N111,seed2_all_s1,seed2_all_s1,578,392,True
+N112,seed2_lift_both_n,seed2_lift_both_n,204,201,True
+N113,rec2_quiet_n,rec2_quiet_n,184,2,True
+N114,rec2_over_n,rec2_over_n,245,62,True
+N115,rec2_quiet_pm,rec2_quiet_pm,23.0,0.256,True
+N116,rec2_quiet_lo,rec2_quiet_lo,10.001,0.0,True
+N117,rec2_quiet_hi,rec2_quiet_hi,37.253,0.632,True
+N118,fishhoek_over,fishhoek_over,14,13,True
+N119,fishhoek_quiet,fishhoek_quiet,10,10,False
+N120,fishhoek_quiet_pm,fishhoek_quiet_pm,18.248,18.692,True
+N121,m9_lift_n,m9_lift_n,416,411,True
+N122,m9_lift_flat_n,m9_lift_flat_n,5,4,True
+N123,m9_lift_perm_n,m9_lift_perm_n,286,285,True
+N124,m9_quiet_n,m9_quiet_n,201,19,True
+N125,m9_quiet_flat_n,m9_quiet_flat_n,46,0,True
+N126,m9_quiet_perm_n,m9_quiet_perm_n,188,6,True
+N127,reference_out_low,reference_out_low,57,0,True
+N128,reference_out_notS,reference_out_notS,57,0,True
+N129,quiet_over_low,quiet_over_low,182,0,True
+N130,t2_1 Richards Bay_windows,Table 1: 1 Richards Bay windows,24000.0,23740.0,True
+N131,t2_1 Richards Bay_days,Table 1: 1 Richards Bay days,745.0,743.0,True
+N132,t2_1 Richards Bay_all_pm,Table 1: 1 Richards Bay all_pm,22.958,15.375,True
+N133,t2_1 Richards Bay_all_lo,Table 1: 1 Richards Bay all_lo,18.122,13.168,True
+N134,t2_1 Richards Bay_all_hi,Table 1: 1 Richards Bay all_hi,28.001,17.687,True
+N135,t2_1 Richards Bay_lift_pm,Table 1: 1 Richards Bay lift_pm,14.542,14.575,True
+N136,t2_1 Richards Bay_lift_lo,Table 1: 1 Richards Bay lift_lo,12.534,12.47,True
+N137,t2_1 Richards Bay_lift_hi,Table 1: 1 Richards Bay lift_hi,16.616,16.867,True
+N138,t2_1 Richards Bay_lift_n,Table 1: 1 Richards Bay lift_n,349.0,346.0,True
+N139,t2_1 Richards Bay_quiet_n,Table 1: 1 Richards Bay quiet_n,186.0,4.0,True
+N140,t2_1 Richards Bay_inside_pm,Table 1: 1 Richards Bay inside_pm,0.562,0.572,True
+N141,t2_1 Richards Bay_energy_pm,Table 1: 1 Richards Bay energy_pm,182.958,183.109,True
+N142,t2_1 Richards Bay_lift1_pm,Table 1: 1 Richards Bay lift1_pm,6.417,6.403,True
+N143,t2_1 Richards Bay_lift1_lo,Table 1: 1 Richards Bay lift1_lo,5.089,5.12,True
+N144,t2_1 Richards Bay_lift1_hi,Table 1: 1 Richards Bay lift1_hi,7.774,7.707,True
+N145,t2_10 Sea Point_windows,Table 1: 10 Sea Point windows,454.0,454.0,False
+N146,t2_10 Sea Point_days,Table 1: 10 Sea Point days,3.0,3.0,False
+N147,t2_10 Sea Point_all_pm,Table 1: 10 Sea Point all_pm,0.0,0.0,False
+N148,t2_10 Sea Point_all_lo,Table 1: 10 Sea Point all_lo,0.0,0.0,False
+N149,t2_10 Sea Point_all_hi,Table 1: 10 Sea Point all_hi,0.0,0.0,False
+N150,t2_10 Sea Point_lift_pm,Table 1: 10 Sea Point lift_pm,0.0,0.0,False
+N151,t2_10 Sea Point_lift_lo,Table 1: 10 Sea Point lift_lo,0.0,0.0,False
+N152,t2_10 Sea Point_lift_hi,Table 1: 10 Sea Point lift_hi,0.0,0.0,False
+N153,t2_10 Sea Point_lift_n,Table 1: 10 Sea Point lift_n,0.0,0.0,False
+N154,t2_10 Sea Point_quiet_n,Table 1: 10 Sea Point quiet_n,0.0,0.0,False
+N155,t2_10 Sea Point_inside_pm,Table 1: 10 Sea Point inside_pm,0.0,0.0,False
+N156,t2_10 Sea Point_energy_pm,Table 1: 10 Sea Point energy_pm,52.863,52.863,False
+N157,t2_10 Sea Point_lift1_pm,Table 1: 10 Sea Point lift1_pm,0.0,0.0,False
+N158,t2_10 Sea Point_lift1_lo,Table 1: 10 Sea Point lift1_lo,0.0,0.0,False
+N159,t2_10 Sea Point_lift1_hi,Table 1: 10 Sea Point lift1_hi,0.0,0.0,False
+N160,t2_13 Saldhana Bay_windows,Table 1: 13 Saldhana Bay windows,15299.0,15297.0,True
+N161,t2_13 Saldhana Bay_days,Table 1: 13 Saldhana Bay days,103.0,103.0,False
+N162,t2_13 Saldhana Bay_all_pm,Table 1: 13 Saldhana Bay all_pm,1.503,1.504,True
+N163,t2_13 Saldhana Bay_all_lo,Table 1: 13 Saldhana Bay all_lo,0.849,0.849,True
+N164,t2_13 Saldhana Bay_all_hi,Table 1: 13 Saldhana Bay all_hi,2.222,2.223,True
+N165,t2_13 Saldhana Bay_lift_pm,Table 1: 13 Saldhana Bay lift_pm,1.307,1.307,True
+N166,t2_13 Saldhana Bay_lift_lo,Table 1: 13 Saldhana Bay lift_lo,0.673,0.673,True
+N167,t2_13 Saldhana Bay_lift_hi,Table 1: 13 Saldhana Bay lift_hi,1.97,1.971,True
+N168,t2_13 Saldhana Bay_lift_n,Table 1: 13 Saldhana Bay lift_n,20.0,20.0,False
+N169,t2_13 Saldhana Bay_quiet_n,Table 1: 13 Saldhana Bay quiet_n,2.0,2.0,False
+N170,t2_13 Saldhana Bay_inside_pm,Table 1: 13 Saldhana Bay inside_pm,0.0,0.0,False
+N171,t2_13 Saldhana Bay_energy_pm,Table 1: 13 Saldhana Bay energy_pm,114.648,114.532,True
+N172,t2_13 Saldhana Bay_lift1_pm,Table 1: 13 Saldhana Bay lift1_pm,2.092,2.092,True
+N173,t2_13 Saldhana Bay_lift1_lo,Table 1: 13 Saldhana Bay lift1_lo,1.234,1.234,False
+N174,t2_13 Saldhana Bay_lift1_hi,Table 1: 13 Saldhana Bay lift1_hi,2.964,2.965,True
+N175,t2_2 Durban_windows,Table 1: 2 Durban windows,5576.0,5576.0,False
+N176,t2_2 Durban_days,Table 1: 2 Durban days,31.0,31.0,False
+N177,t2_2 Durban_all_pm,Table 1: 2 Durban all_pm,1.076,1.076,False
+N178,t2_2 Durban_all_lo,Table 1: 2 Durban all_lo,0.361,0.361,False
+N179,t2_2 Durban_all_hi,Table 1: 2 Durban all_hi,1.947,1.947,False
+N180,t2_2 Durban_lift_pm,Table 1: 2 Durban lift_pm,1.076,1.076,False
+N181,t2_2 Durban_lift_lo,Table 1: 2 Durban lift_lo,0.361,0.361,False
+N182,t2_2 Durban_lift_hi,Table 1: 2 Durban lift_hi,1.947,1.947,False
+N183,t2_2 Durban_lift_n,Table 1: 2 Durban lift_n,6.0,6.0,False
+N184,t2_2 Durban_quiet_n,Table 1: 2 Durban quiet_n,0.0,0.0,False
+N185,t2_2 Durban_inside_pm,Table 1: 2 Durban inside_pm,0.179,0.179,False
+N186,t2_2 Durban_energy_pm,Table 1: 2 Durban energy_pm,73.35,73.35,False
+N187,t2_2 Durban_lift1_pm,Table 1: 2 Durban lift1_pm,1.793,1.793,False
+N188,t2_2 Durban_lift1_lo,Table 1: 2 Durban lift1_lo,0.907,0.907,False
+N189,t2_2 Durban_lift1_hi,Table 1: 2 Durban lift1_hi,2.85,2.85,False
+N190,t2_4 Bird Island_windows,Table 1: 4 Bird Island windows,5876.0,5876.0,False
+N191,t2_4 Bird Island_days,Table 1: 4 Bird Island days,66.0,66.0,False
+N192,t2_4 Bird Island_all_pm,Table 1: 4 Bird Island all_pm,0.17,0.17,False
+N193,t2_4 Bird Island_all_lo,Table 1: 4 Bird Island all_lo,0.0,0.0,False
+N194,t2_4 Bird Island_all_hi,Table 1: 4 Bird Island all_hi,0.5,0.5,False
+N195,t2_4 Bird Island_lift_pm,Table 1: 4 Bird Island lift_pm,0.0,0.0,False
+N196,t2_4 Bird Island_lift_lo,Table 1: 4 Bird Island lift_lo,0.0,0.0,False
+N197,t2_4 Bird Island_lift_hi,Table 1: 4 Bird Island lift_hi,0.0,0.0,False
+N198,t2_4 Bird Island_lift_n,Table 1: 4 Bird Island lift_n,0.0,0.0,False
+N199,t2_4 Bird Island_quiet_n,Table 1: 4 Bird Island quiet_n,1.0,1.0,False
+N200,t2_4 Bird Island_inside_pm,Table 1: 4 Bird Island inside_pm,0.0,0.0,False
+N201,t2_4 Bird Island_energy_pm,Table 1: 4 Bird Island energy_pm,24.166,24.166,False
+N202,t2_4 Bird Island_lift1_pm,Table 1: 4 Bird Island lift1_pm,0.0,0.0,False
+N203,t2_4 Bird Island_lift1_lo,Table 1: 4 Bird Island lift1_lo,0.0,0.0,False
+N204,t2_4 Bird Island_lift1_hi,Table 1: 4 Bird Island lift1_hi,0.0,0.0,False
+N205,t2_5 St Croix Island_windows,Table 1: 5 St Croix Island windows,21581.0,21574.0,True
+N206,t2_5 St Croix Island_days,Table 1: 5 St Croix Island days,291.0,291.0,False
+N207,t2_5 St Croix Island_all_pm,Table 1: 5 St Croix Island all_pm,1.158,1.066,True
+N208,t2_5 St Croix Island_all_lo,Table 1: 5 St Croix Island all_lo,0.673,0.607,True
+N209,t2_5 St Croix Island_all_hi,Table 1: 5 St Croix Island all_hi,1.722,1.602,True
+N210,t2_5 St Croix Island_lift_pm,Table 1: 5 St Croix Island lift_pm,0.927,0.834,True
+N211,t2_5 St Croix Island_lift_lo,Table 1: 5 St Croix Island lift_lo,0.5,0.429,True
+N212,t2_5 St Croix Island_lift_hi,Table 1: 5 St Croix Island lift_hi,1.444,1.329,True
+N213,t2_5 St Croix Island_lift_n,Table 1: 5 St Croix Island lift_n,20.0,18.0,True
+N214,t2_5 St Croix Island_quiet_n,Table 1: 5 St Croix Island quiet_n,2.0,2.0,False
+N215,t2_5 St Croix Island_inside_pm,Table 1: 5 St Croix Island inside_pm,0.0,0.0,False
+N216,t2_5 St Croix Island_energy_pm,Table 1: 5 St Croix Island energy_pm,27.988,27.997,True
+N217,t2_5 St Croix Island_lift1_pm,Table 1: 5 St Croix Island lift1_pm,1.992,1.808,True
+N218,t2_5 St Croix Island_lift1_lo,Table 1: 5 St Croix Island lift1_lo,1.345,1.206,True
+N219,t2_5 St Croix Island_lift1_hi,Table 1: 5 St Croix Island lift1_hi,2.699,2.488,True
+N220,t2_7 St_Francis_windows,Table 1: 7 St_Francis windows,421.0,421.0,False
+N221,t2_7 St_Francis_days,Table 1: 7 St_Francis days,134.0,134.0,False
+N222,t2_7 St_Francis_all_pm,Table 1: 7 St_Francis all_pm,49.881,49.881,False
+N223,t2_7 St_Francis_all_lo,Table 1: 7 St_Francis all_lo,31.777,31.777,False
+N224,t2_7 St_Francis_all_hi,Table 1: 7 St_Francis all_hi,70.26,70.26,False
+N225,t2_7 St_Francis_lift_pm,Table 1: 7 St_Francis lift_pm,49.881,49.881,False
+N226,t2_7 St_Francis_lift_lo,Table 1: 7 St_Francis lift_lo,31.777,31.777,False
+N227,t2_7 St_Francis_lift_hi,Table 1: 7 St_Francis lift_hi,70.26,70.26,False
+N228,t2_7 St_Francis_lift_n,Table 1: 7 St_Francis lift_n,21.0,21.0,False
+N229,t2_7 St_Francis_quiet_n,Table 1: 7 St_Francis quiet_n,0.0,0.0,False
+N230,t2_7 St_Francis_inside_pm,Table 1: 7 St_Francis inside_pm,0.0,0.0,False
+N231,t2_7 St_Francis_energy_pm,Table 1: 7 St_Francis energy_pm,581.948,581.948,False
+N232,t2_7 St_Francis_lift1_pm,Table 1: 7 St_Francis lift1_pm,2.375,2.375,False
+N233,t2_7 St_Francis_lift1_lo,Table 1: 7 St_Francis lift1_lo,0.0,0.0,False
+N234,t2_7 St_Francis_lift1_hi,Table 1: 7 St_Francis lift1_hi,7.044,7.044,False
+N235,t2_9 Fish Hoek_windows,Table 1: 9 Fish Hoek windows,548.0,535.0,True
+N236,t2_9 Fish Hoek_days,Table 1: 9 Fish Hoek days,4.0,4.0,False
+N237,t2_9 Fish Hoek_all_pm,Table 1: 9 Fish Hoek all_pm,25.547,24.299,True
+N238,t2_9 Fish Hoek_all_lo,Table 1: 9 Fish Hoek all_lo,0.0,0.0,False
+N239,t2_9 Fish Hoek_all_hi,Table 1: 9 Fish Hoek all_hi,48.309,48.309,False
+N240,t2_9 Fish Hoek_lift_pm,Table 1: 9 Fish Hoek lift_pm,0.0,0.0,False
+N241,t2_9 Fish Hoek_lift_lo,Table 1: 9 Fish Hoek lift_lo,0.0,0.0,False
+N242,t2_9 Fish Hoek_lift_hi,Table 1: 9 Fish Hoek lift_hi,0.0,0.0,False
+N243,t2_9 Fish Hoek_lift_n,Table 1: 9 Fish Hoek lift_n,0.0,0.0,False
+N244,t2_9 Fish Hoek_quiet_n,Table 1: 9 Fish Hoek quiet_n,10.0,10.0,False
+N245,t2_9 Fish Hoek_inside_pm,Table 1: 9 Fish Hoek inside_pm,,,False
+N246,t2_9 Fish Hoek_energy_pm,Table 1: 9 Fish Hoek energy_pm,67.518,69.159,True
+N247,t2_9 Fish Hoek_lift1_pm,Table 1: 9 Fish Hoek lift1_pm,0.0,0.0,False
+N248,t2_9 Fish Hoek_lift1_lo,Table 1: 9 Fish Hoek lift1_lo,0.0,0.0,False
+N249,t2_9 Fish Hoek_lift1_hi,Table 1: 9 Fish Hoek lift1_hi,0.0,0.0,False
+M17_01,m17_line_a,M17 line (a) busiest days,,concentrated,False
+M17_02,m17_line_b,M17 line (b) season,,other,False
+M17_03,m17_rb_top5_share_max_pct,"Reading 3 / App B: RB busiest 5% of days, largest share %",,51.724,False
+M17_04,m17_rb_rec0_days,App B: M17,,372,False
+M17_05,m17_rb_rec0_crossing_days,App B: M17,,96,False
+M17_06,m17_rb_rec0_top5_share_pct,App B: M17,,47.159,False
+M17_07,m17_rb_rec1_days,App B: M17,,123,False
+M17_08,m17_rb_rec1_crossing_days,App B: M17,,43,False
+M17_09,m17_rb_rec1_top5_share_pct,App B: M17,,34.821,False
+M17_10,m17_rb_rec2_days,App B: M17,,248,False
+M17_11,m17_rb_rec2_crossing_days,App B: M17,,40,False
+M17_12,m17_rb_rec2_top5_share_pct,App B: M17,,51.724,False
+M17_13,m17_rb_days,Reading 3 / App B: RB recording days,,743,False
+M17_14,m17_rb_crossing_days,Reading 3 / App B: RB days with a lift-backed crossing,,179,False
+M17_15,m17_rb_rec0_R,App B: M17,,1.411,False
+M17_16,m17_rb_rec0_R_lo,App B: M17,,0.959,False
+M17_17,m17_rb_rec0_R_hi,App B: M17,,2.089,False
+M17_18,m17_rb_rec0_R_passby,App B: M17,,0.766,False
+M17_19,m17_rb_rec0_R_passby_lo,App B: M17,,0.648,False
+M17_20,m17_rb_rec0_R_passby_hi,App B: M17,,0.906,False
+M17_21,m17_rb_rec1_R,App B: M17,,1.048,False
+M17_22,m17_rb_rec1_R_lo,App B: M17,,0.638,False
+M17_23,m17_rb_rec1_R_hi,App B: M17,,1.742,False
+M17_24,m17_rb_rec1_R_passby,App B: M17,,0.637,False
+M17_25,m17_rb_rec1_R_passby_lo,App B: M17,,0.53,False
+M17_26,m17_rb_rec1_R_passby_hi,App B: M17,,0.767,False
+M17_27,m17_rb_rec2_R,App B: M17,,1.342,False
+M17_28,m17_rb_rec2_R_lo,App B: M17,,0.749,False
+M17_29,m17_rb_rec2_R_hi,App B: M17,,2.279,False
+M17_30,m17_rb_rec2_R_passby,App B: M17,,1.718,False
+M17_31,m17_rb_rec2_R_passby_lo,App B: M17,,1.373,False
+M17_32,m17_rb_rec2_R_passby_hi,App B: M17,,2.173,False
+M17_33,m17_countable_R_min_lo,"App B: season ratio, lowest lower bound",,0.054,False
+M17_34,m17_countable_R_max_hi,"App B: season ratio, highest upper bound",,2.279,False
+M18_01,m18_rec0_windows,App B: M18,,7993,False
+M18_02,m18_rec0_lift_n,App B: M18,,74,False
+M18_03,m18_rec0_lift_pm,Reading 3 (3b): rec 0 by final A seed ‰,,9.258,False
+M18_04,m18_rec0_lift_lo,Reading 3 (3b): lower,,6.705,False
+M18_05,m18_rec0_lift_hi,Reading 3 (3b): upper,,12.156,False
+M18_06,m18_rec0_map_lift_n,App B: M18,,176,False
+M18_07,m18_rec0_map_lift_pm,App B: M18,,22.019,False
+M18_08,m18_rec0_both_n,App B: M18,,59,False
+M18_09,m18_line,M18 line,,above,False
+M19_01,m19_e_rb_q1_pct,App B: M19,,23.891,False
+M19_02,m19_e_rb_q4_pct,App B: M19,,16.041,False
+M19_03,m19_e_rb_q1_lift6_pct,App B: M19,,50.571,False
+M19_04,m19_e_rb_q4_lift6_pct,App B: M19,,45.109,False
+M19_05,m19_line_e,App B: M19,,numbers_only,False
+M19_06,m19_line_L1,M19 line L1,,last_N_days,False
+M19_07,m19_L1_N,App B: M19,,15,False
+M19_08,m19_line_L2,M19 line L2,,cannot_tell,False
+M19_09,m19_line_L3,M19 line L3,,holds,False
+M19_10,m19_line_L4,M19 line L4,,above,False
+M19_11,m19_line_L5,M19 line L5,,model_crosses_more,False
+M19_12,m19_rec0_low_days,App B: M19,,63,False
+M19_13,m19_rec0_rec_median,App B: M19,,69.4,False
+M19_14,m19_rec0_run_days,App B: M19,,15,False
+M19_15,m19_rec0_run_below_min,App B: M19,,13.155,False
+M19_16,m19_rec0_run_below_max,App B: M19,,23.722,False
+M19_17,m19_rec0_run_band_drop_min,App B: M19,,-30.8,False
+M19_18,m19_rec0_run_band_drop_max,App B: M19,,-9.5,False
+M19_19,m19_rec0_run_shape_in,App B: M19,,13.5,False
+M19_20,m19_rec0_run_shape_prev,App B: M19,,26.7,False
+M19_21,m19_rec0_run_daily_sd_in,App B: M19,,2.665,False
+M19_22,m19_rec0_run_daily_sd_prev,App B: M19,,9.739,False
+M19_23,m19_rec0_run_entry_step_db,App B: M19,,-25.967,False
+M19_24,m19_rec0_run_spread_false_pct,App B: M19,,0.091,False
+M19_25,m19_rec0_run_duration_false_pct,App B: M19,,0.005,False
+M19_26,m19_rec0_run_finite_false_pct,App B: M19,,0.0,False
+M19_27,m19_rec0_run_first,App B: M19,,2019-09-21,False
+M19_28,m19_rec0_run_last,App B: M19,,2019-10-05,False
+M19_29,m19_rec0_run_entry_time,App B: M19,,2019-09-20 21:00:00,False
+M19_30,m19_rec0_run_entry_file,App B: M19,,False,False
+M19_31,m19_rec0_tail_windows,App B: M19,,429,False
+M19_32,m19_rec0_tail_map_lift,App B: M19,,49,False
+M19_33,m19_rec0_tail_seedA_lift,App B: M19,,30,False
+M19_34,m19_rec0_tail_below_min,App B: M19,,13.155,False
+M19_35,m19_rec0_tail_below_max,App B: M19,,23.722,False
+M19_36,m19_c1_rb_pm,Reading 3: RB without rec 0 tail ‰,,12.741,False
+M19_37,m19_c1_rb_lo,Reading 3: lower,,11.032,False
+M19_38,m19_c1_rb_hi,Reading 3: upper,,14.452,False
+M19_39,m19_c1_saldhana_bay_pm,App B: M19,,1.307,False
+M19_40,m19_c1_saldhana_bay_lo,App B: M19,,0.673,False
+M19_41,m19_c1_saldhana_bay_hi,App B: M19,,1.971,False
+M19_42,m19_c1_durban_pm,App B: M19,,1.076,False
+M19_43,m19_c1_durban_lo,App B: M19,,0.361,False
+M19_44,m19_c1_durban_hi,App B: M19,,1.947,False
+M19_45,m19_c1_bird_island_pm,App B: M19,,0.0,False
+M19_46,m19_c1_bird_island_lo,App B: M19,,0.0,False
+M19_47,m19_c1_bird_island_hi,App B: M19,,0.0,False
+M19_48,m19_c1_st_croix_island_pm,App B: M19,,0.834,False
+M19_49,m19_c1_st_croix_island_lo,App B: M19,,0.429,False
+M19_50,m19_c1_st_croix_island_hi,App B: M19,,1.329,False
+M19_51,m19_c1_others_hi_max,App B: M19,,1.971,False
+M19_52,m19_c2_rb_pm,App B: M19,,13.728,False
+M19_53,m19_c2_rb_lo,App B: M19,,11.867,False
+M19_54,m19_c2_rb_hi,App B: M19,,15.649,False
+M19_55,m19_c2_saldhana_bay_pm,App B: M19,,1.307,False
+M19_56,m19_c2_saldhana_bay_lo,App B: M19,,0.673,False
+M19_57,m19_c2_saldhana_bay_hi,App B: M19,,1.971,False
+M19_58,m19_c2_durban_pm,App B: M19,,1.111,False
+M19_59,m19_c2_durban_lo,App B: M19,,0.372,False
+M19_60,m19_c2_durban_hi,App B: M19,,2.012,False
+M19_61,m19_c2_bird_island_pm,App B: M19,,0.0,False
+M19_62,m19_c2_bird_island_lo,App B: M19,,0.0,False
+M19_63,m19_c2_bird_island_hi,App B: M19,,0.0,False
+M19_64,m19_c2_st_croix_island_pm,App B: M19,,0.841,False
+M19_65,m19_c2_st_croix_island_lo,App B: M19,,0.421,False
+M19_66,m19_c2_st_croix_island_hi,App B: M19,,1.344,False
+M19_67,m19_c2_others_hi_max,App B: M19,,2.012,False
+M19_68,m19_m18_tail_out_pm,Reading 3 (3b): seed A without tail ‰,,5.817,False
+M19_69,m19_m18_tail_out_lo,App B: M19,,4.401,False
+M19_70,m19_m18_tail_out_hi,App B: M19,,7.327,False
+M19_71,m19_m18_tail_out_n,App B: M19,,44,False
+M19_72,m19_m18_low_out_pm,App B: M19,,6.334,False
+M19_73,m19_m18_low_out_lo,App B: M19,,4.732,False
+M19_74,m19_m18_low_out_hi,App B: M19,,8.012,False
+M19_75,m19_L5_p1_pct,App B: M19,,24.709,False
+M19_76,m19_L5_p0_pct,App B: M19,,53.173,False
+M19_77,m19_L5_q1_pct,App B: M19,,46.226,False
+M19_78,m19_L5_q0_pct,App B: M19,,3.158,False
+M19_79,m19_perm_Richards_Bay_rec_0_obs,App B: M19,,47.159,False
+M19_80,m19_perm_Richards_Bay_rec_0_mean,App B: M19,,24.936,False
+M19_81,m19_perm_Richards_Bay_rec_0_p95,App B: M19,,27.273,False
+M19_82,m19_perm_Richards_Bay_rec_1_obs,App B: M19,,34.821,False
+M19_83,m19_perm_Richards_Bay_rec_1_mean,App B: M19,,20.631,False
+M19_84,m19_perm_Richards_Bay_rec_1_p95,App B: M19,,23.214,False
+M19_85,m19_perm_Richards_Bay_rec_2_obs,App B: M19,,51.724,False
+M19_86,m19_perm_Richards_Bay_rec_2_mean,App B: M19,,33.328,False
+M19_87,m19_perm_Richards_Bay_rec_2_p95,App B: M19,,39.655,False
+M19_88,m19_perm_Saldhana_Bay_rec_8_obs,App B: M19,,100.0,False
+M19_89,m19_perm_Saldhana_Bay_rec_8_mean,App B: M19,,100.0,False
+M19_90,m19_perm_Saldhana_Bay_rec_8_p95,App B: M19,,100.0,False
+M19_91,m19_perm_Saldhana_Bay_rec_10_obs,App B: M19,,44.444,False
+M19_92,m19_perm_Saldhana_Bay_rec_10_mean,App B: M19,,30.506,False
+M19_93,m19_perm_Saldhana_Bay_rec_10_p95,App B: M19,,38.889,False
+M19_94,m19_perm_Durban_rec_3_obs,App B: M19,,50.0,False
+M19_95,m19_perm_Durban_rec_3_mean,App B: M19,,40.683,False
+M19_96,m19_perm_Durban_rec_3_p95,App B: M19,,66.667,False
+M19_97,m19_perm_Bird_Island_rec_4_obs,App B: M19,,,False
+M19_98,m19_perm_Bird_Island_rec_4_mean,App B: M19,,,False
+M19_99,m19_perm_Bird_Island_rec_4_p95,App B: M19,,,False
+M19_100,m19_perm_Bird_Island_rec_5_obs,App B: M19,,,False
+M19_101,m19_perm_Bird_Island_rec_5_mean,App B: M19,,,False
+M19_102,m19_perm_Bird_Island_rec_5_p95,App B: M19,,,False
+M19_103,m19_perm_St_Croix_Island_rec_4_obs,App B: M19,,100.0,False
+M19_104,m19_perm_St_Croix_Island_rec_4_mean,App B: M19,,100.0,False
+M19_105,m19_perm_St_Croix_Island_rec_4_p95,App B: M19,,100.0,False
+M19_106,m19_perm_St_Croix_Island_rec_5_obs,App B: M19,,92.308,False
+M19_107,m19_perm_St_Croix_Island_rec_5_mean,App B: M19,,59.154,False
+M19_108,m19_perm_St_Croix_Island_rec_5_p95,App B: M19,,69.231,False
+M19_109,m19_perm_St_Croix_Island_rec_6_obs,App B: M19,,100.0,False
+M19_110,m19_perm_St_Croix_Island_rec_6_mean,App B: M19,,100.0,False
+M19_111,m19_perm_St_Croix_Island_rec_6_p95,App B: M19,,100.0,False
+M19_112,m19_perm_rec_0_without_20190921_onwards_obs,App B: M19,,37.795,False
+M19_113,m19_perm_rec_0_without_20190921_onwards_mean,App B: M19,,29.551,False
+M19_114,m19_perm_rec_0_without_20190921_onwards_p95,App B: M19,,32.283,False
+M19_115,m19_richards_bay_rec0_low_days,App B: M19,,63,False
+M19_116,m19_richards_bay_rec0_rec_days,App B: M19,,371,False
+M19_117,m19_richards_bay_rec1_low_days,App B: M19,,12,False
+M19_118,m19_richards_bay_rec1_rec_days,App B: M19,,123,False
+M19_119,m19_richards_bay_rec2_low_days,App B: M19,,14,False
+M19_120,m19_richards_bay_rec2_rec_days,App B: M19,,247,False
+M19_121,m19_sea_point_rec9_low_days,App B: M19,,0,False
+M19_122,m19_sea_point_rec9_rec_days,App B: M19,,3,False
+M19_123,m19_saldhana_bay_rec8_low_days,App B: M19,,0,False
+M19_124,m19_saldhana_bay_rec8_rec_days,App B: M19,,49,False
+M19_125,m19_saldhana_bay_rec10_low_days,App B: M19,,0,False
+M19_126,m19_saldhana_bay_rec10_rec_days,App B: M19,,54,False
+M19_127,m19_durban_rec3_low_days,App B: M19,,1,False
+M19_128,m19_durban_rec3_rec_days,App B: M19,,31,False
+M19_129,m19_bird_island_rec4_low_days,App B: M19,,1,False
+M19_130,m19_bird_island_rec4_rec_days,App B: M19,,65,False
+M19_131,m19_bird_island_rec5_low_days,App B: M19,,0,False
+M19_132,m19_bird_island_rec5_rec_days,App B: M19,,1,False
+M19_133,m19_st_croix_island_rec4_low_days,App B: M19,,0,False
+M19_134,m19_st_croix_island_rec4_rec_days,App B: M19,,62,False
+M19_135,m19_st_croix_island_rec5_low_days,App B: M19,,0,False
+M19_136,m19_st_croix_island_rec5_rec_days,App B: M19,,131,False
+M19_137,m19_st_croix_island_rec6_low_days,App B: M19,,4,False
+M19_138,m19_st_croix_island_rec6_rec_days,App B: M19,,97,False
+M19_139,m19_st_francis_rec7_low_days,App B: M19,,0,False
+M19_140,m19_st_francis_rec7_rec_days,App B: M19,,475,False
+M19_141,m19_fish_hoek_rec8_low_days,App B: M19,,0,False
+M19_142,m19_fish_hoek_rec8_rec_days,App B: M19,,4,False
+M19X_01,m19x_rec0_R_without_tail,App B: M19 extras,,0.898,False
+M19X_02,m19x_rec0_R_without_tail_lo,App B: M19 extras,,0.642,False
+M19X_03,m19x_rec0_R_without_tail_hi,App B: M19 extras,,1.272,False
+M19X_04,m19x_rec0_early_low_days,App B: M19 extras,,48.0,False
+M19X_05,m19x_rec0_early_low_windows,App B: M19 extras,,933.0,False
+M19X_06,m19x_rec0_early_low_lift,App B: M19 extras,,2.0,False
+M19X_07,m19x_rec0_low_days,App B: M19 extras,,63.0,False
+M19X_08,m19x_rec0_runs,App B: M19 extras,,9.0,False
+M19X_09,m19x_rec0_days_in_runs,App B: M19 extras,,53.0,False
+M19X_10,m19x_rec0_last_run_windows,App B: M19 extras,,429.0,False
+M19X_11,m19x_rec0_last_run_lift,App B: M19 extras,,49.0,False
+M19X_12,m19x_rec0_last_run_ends_lift,App B: M19 extras,,47.0,False
+M19X_13,m19x_rec0_last_run_ends_days,App B: M19 extras,,7.0,False
+M19X_14,m19x_rec0_last_run_mid_days,App B: M19 extras,,8.0,False
+M19X_15,m19x_rec0_last_run_mid_lift,App B: M19 extras,,2.0,False
+M19X_16,m19x_rec0_last_run_mid_windows,App B: M19 extras,,235.0,False
+M19X_17,m19x_rec0_early_runs_shape_min,App B: M19 extras,,19.4,False
+M19X_18,m19x_rec0_early_runs_shape_max,App B: M19 extras,,28.25,False

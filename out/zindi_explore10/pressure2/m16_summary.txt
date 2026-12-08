@@ -1,0 +1,25 @@
+# M16 windows passing S with (i)<3 dB: rank correlation of shape and share by recorder (500 windows or more)
+             site  rec  windows  shape_median    rho   p
+   1 Richards Bay    0     2264         22.80 -0.427 0.0
+   1 Richards Bay    1     2169         28.80 -0.557 0.0
+   1 Richards Bay    2     1521         28.10 -0.278 0.0
+  13 Saldhana Bay    8     3604         21.90 -0.299 0.0
+  13 Saldhana Bay   10     2709         29.50 -0.399 0.0
+         2 Durban    3     2792         27.60 -0.646 0.0
+    4 Bird Island    4     4160         11.70 -0.574 0.0
+5 St Croix Island    4     3470         22.85 -0.206 0.0
+5 St Croix Island    5     5103         29.40 -0.440 0.0
+5 St Croix Island    6     4154         27.80 -0.372 0.0
+median over recorders -0.413, share of recorders negative 1.00 (10/10)
+line → even with nothing moving, the flatter the shape, the higher the reading
+# median shape by station (after S, all windows and (i)<3 dB)
+                   shape_median_S  shape_median_quiet_S
+site                                                   
+1 Richards Bay               28.6                  26.2
+10 Sea Point                 36.0                  32.1
+13 Saldhana Bay              27.7                  25.0
+2 Durban                     29.3                  27.6
+4 Bird Island                13.4                  12.0
+5 St Croix Island            26.6                  26.8
+7 St_Francis                  8.7                   8.4
+9 Fish Hoek                  10.3                   9.6

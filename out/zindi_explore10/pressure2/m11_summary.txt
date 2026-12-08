@@ -1,0 +1,45 @@
+# M11 T_match and crossings of vessel-free synthetic windows (kind 0, 1)
+              model  n_syn  T_match  y50_check  none_match  decoy_match  vessel_match  both_match  vesselfree_match
+   cnnloso_richards  75663   0.1534       0.15      0.0235       0.0184        0.6622      0.5626            0.0191
+cnnloso_richards_s1  75663   0.1540       0.15      0.0251       0.0202        0.6624      0.5668            0.0208
+# M11 table (‰ with 90% day-bootstrap interval, s0 = 1st seed cnnloso_richards, s1 = 2nd seed)
+                     0       1       2             3
+part             rec 0   rec 1   rec 2  Richards Bay
+windows           8000    8000    8000         24000
+days               372     123     250           745
+all_pm_s0       23.875  14.375  30.625        22.958
+all_lo_s0       18.842  10.898   17.74        18.122
+all_hi_s0       29.138  18.007   45.45        28.001
+all_n_s0           191     115     245           551
+lift_pm_s0      22.375    14.0    7.25        14.542
+lift_lo_s0      17.553   10.63   5.412        12.534
+lift_hi_s0      27.502  17.633   9.285        16.616
+lift_n_s0          179     112      58           349
+quiet_n_s0           1       1     184           186
+weak_n_s0           11       2       3            16
+all_pm_s1         24.5    18.0   29.75        24.083
+all_lo_s1       19.396  13.902  16.795        19.188
+all_hi_s1       30.269  21.887  44.373        29.207
+all_n_s1           196     144     238           578
+lift_pm_s1      22.375  17.625     6.5          15.5
+lift_lo_s1      17.755  13.595   4.964        13.301
+lift_hi_s1      27.448  21.576   8.177        17.773
+lift_n_s1          179     141      52           372
+quiet_n_s1           9       2     183           194
+weak_n_s1            8       1       3            12
+all_both           111      72     212           395
+all_ov_of_s0     0.581   0.626   0.865         0.717
+all_ov_of_s1     0.566     0.5   0.891         0.683
+lift_both          105      71      28           204
+lift_ov_of_s0    0.587   0.634   0.483         0.585
+lift_ov_of_s1    0.587   0.504   0.538         0.548
+quiet_both           1       1     183           185
+quiet_ov_of_s0     1.0     1.0   0.995         0.995
+quiet_ov_of_s1   0.111     0.5     1.0         0.954
+cluster (rec 2, 2024-05, quiet crossings of s0) 182 windows, of which s1 also crosses 182 (1.000)
+correlation (rank, s0 vs s1 over the 24,000 Richards Bay windows): 0.782
+pre-stated line A1 (all crossings on rec 0: s0 23.9‰ vs s1 24.5‰, ratio 1.03) → within 1.5x: add 1 clause 'a difference of build and training set, not of the seed'
+pre-stated line A2 (RB lift-backed s0 14.54‰ vs s1 15.50‰, ratio 1.07) → within 1.5x: no 2nd seeds for the other station-held-out models
+pre-stated line B1 (lower bound of RB lift-backed for s1 13.30‰ vs 2.0) → lower bound > 2.0: add 'a second seed gives 15.5‰' to reading 3, and state in the limits 'Richards Bay has 2 seeds, the others 1 seed'
+pre-stated line B2 (share of the cluster that s1 also crosses 1.000) → 50% or more: 'not seed-dependent; something on the recording side'
+pre-stated line B3 (lift-backed overlap /s0 0.585, /s1 0.548, smaller 0.548) → 50% or more: add nothing

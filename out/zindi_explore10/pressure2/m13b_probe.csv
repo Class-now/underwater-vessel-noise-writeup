@@ -1,0 +1,10 @@
+probe,windows,over,share
+orig_low,183,183,1.0
+orig_ref,160,0,0.0
+a_low_common_removed,183,181,0.9890710382513661
+b_low_shape_to_ref,183,0,0.0
+c_ref_shape_to_low,160,136,0.85
+orig_rec0,182,0,0.0
+c2_rec0_shape_to_low,182,144,0.7912087912087912
+orig_rec1,182,0,0.0
+c2_rec1_shape_to_low,182,145,0.7967032967032966

@@ -1,0 +1,41 @@
+done cnn2_mix 7847 T_match=0.1353
+done cnnloso_dbs 17354 T_match=0.1444
+done cnnloso_richards 24000 T_match=0.1534
+done cnnloso_scs 24133 T_match=0.1430
+done cnnloso_stfrancis 421 T_match=0.1600
+max difference between re-reading the original windows and s in m6_obs 2.98e-08
+crossing agreement (re-read vs om in m6_obs): 73755/73755
+                       group  windows  over  flat_kept  flat_kept_pct  perm_kept  perm_kept_pct  flat_new  perm_new  flat_permille  perm_permille  orig_permille  med_s_over  med_sflat_over
+                         all    73755   641         52           8.11        484          75.51         0       612           0.71          14.86           8.69        0.27            0.00
+                        lift    22960   416          5           1.20        286          68.75         0       594           0.22          38.33          18.12        0.23            0.00
+                        weak    18019    24          1           4.17         10          41.67         0         9           0.06           1.05           1.33        0.18            0.01
+                       quiet    32776   201         46          22.89        188          93.53         0         9           1.40           6.01           6.13        0.35            0.14
+quiet RB rec2 2024-05-16..25      243   182         46          25.27        182         100.00         0         0         189.30         748.97         748.97        0.35            0.14
+                 quiet other    32533    19          0           0.00          6          31.58         0         9           0.00           0.46           0.58        0.18            0.01
+             site     k  windows  over  flat_kept  perm_kept  flat_over  perm_over
+   1 Richards Bay  lift    11586   349          5        243          5        554
+   1 Richards Bay quiet     6138   186         46        184         46        186
+   1 Richards Bay  weak     6276    16          1          8          1         11
+     10 Sea Point  lift      164     0          0          0          0          0
+     10 Sea Point quiet       65     0          0          0          0          0
+     10 Sea Point  weak      225     0          0          0          0          0
+  13 Saldhana Bay  lift     5225    20          0         18          0        246
+  13 Saldhana Bay quiet     6313     2          0          0          0          0
+  13 Saldhana Bay  weak     3761     1          0          1          0          5
+         2 Durban  lift     1393     6          0          3          0         17
+         2 Durban quiet     2792     0          0          0          0          0
+         2 Durban  weak     1391     0          0          0          0          0
+    4 Bird Island  lift      717     0          0          0          0          1
+    4 Bird Island quiet     4242     1          0          0          0          0
+    4 Bird Island  weak      917     0          0          0          0          0
+5 St Croix Island  lift     3460    20          0         12          0         39
+5 St Croix Island quiet    12727     2          0          0          0          2
+5 St Croix Island  weak     5394     3          0          1          0          3
+     7 St_Francis  lift      366    21          0         10          0         22
+     7 St_Francis quiet       24     0          0          0          0          0
+     7 St_Francis  weak       31     0          0          0          0          0
+      9 Fish Hoek  lift       49     0          0          0          0          1
+      9 Fish Hoek quiet      475    10          0          4          0          9
+      9 Fish Hoek  weak       24     4          0          0          0          0
+reading thresholds: quiet kept 22.9% (>=70: static shape), lift kept 1.2% (<30: transient, >=70: drop 'transient')
+verdict: lift: may be described as a transient lift

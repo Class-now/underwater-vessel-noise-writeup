@@ -1,0 +1,5 @@
+M18 recorder 0 after S: 7993 windows on 372 days
+  cnn2_mix (final A seed, never saw recorders 0 and 8), T_match 0.1353: lift-backed 74 = 9.26 permille (90% 6.70-12.16)
+  map model (Richards Bay left out): lift-backed 176 = 22.02 permille (90% 17.39-27.04)
+  crossed by both: 59
+  other four ranked stations, largest upper bound: 1.971 permille -> line: lower bound above

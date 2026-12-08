@@ -1,0 +1,10 @@
+site,windows,kept,removed,removed_pct,spread,duration,finite,low,lift_over_in_S,lift_over_out_S,weak_over_in_S,weak_over_out_S,quiet_over_in_S,quiet_over_out_S
+1 Richards Bay,24000,23740,260,1.08,183,60,0,197,346,3,15,1,4,182
+10 Sea Point,454,454,0,0.0,0,0,0,0,0,0,0,0,0,0
+13 Saldhana Bay,15299,15297,2,0.01,2,0,0,0,20,0,1,0,2,0
+2 Durban,5576,5576,0,0.0,0,0,0,0,6,0,0,0,0,0
+4 Bird Island,5876,5876,0,0.0,0,0,0,0,0,0,0,0,1,0
+5 St Croix Island,21581,21574,7,0.03,7,0,0,0,18,2,3,0,2,0
+7 St_Francis,421,421,0,0.0,0,0,0,0,21,0,0,0,0,0
+9 Fish Hoek,548,535,13,2.37,13,0,0,0,0,0,3,1,10,0
+all,73755.0,73473.0,282.0,0.38,205.0,60.0,0.0,197.0,411.0,5.0,22.0,2.0,19.0,182.0

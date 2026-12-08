@@ -1,0 +1,19 @@
+low-state windows 183 (low in all 15 minutes, 2024-05-16 19:10:00 to 2024-05-25 23:16:00), crossings 183
+reference: rec 2, passes S, (i)<3 dB, no crossing; from 2024-04-16 to 05-15, nearest to 05-16 first, 160 windows (2024-04-16 03:01:00 to 2024-05-15 22:39:00), filled from 2023: 0
+(c2) rec 0: 182 windows (2017-05-10 04:01:00 to 2017-06-16 15:52:00), median shape 22.8 dB
+(c2) rec 1: 182 windows (2020-10-03 02:07:00 to 2020-10-09 21:36:00), median shape 25.6 dB
+               probe  windows  over  share
+            orig_low      183   183  1.000
+            orig_ref      160     0  0.000
+a_low_common_removed      183   181  0.989
+  b_low_shape_to_ref      183     0  0.000
+  c_ref_shape_to_low      160   136  0.850
+           orig_rec0      182     0  0.000
+c2_rec0_shape_to_low      182   144  0.791
+           orig_rec1      182     0  0.000
+c2_rec1_shape_to_low      182   145  0.797
+band shape (31.6 Hz − 7.9 kHz): low state 6.0 dB, reference (median of per-band medians) 28.8 dB, reference median per window 29.2 dB
+reading line (b): under 10% → given back the normal shape, they no longer cross
+reading line (c): 50% or more → ordinary windows where nothing moves also cross, just by being given this shape
+reading line (c2) rec 0: 50% or more → ordinary windows where nothing moves also cross, just by being given this shape
+reading line (c2) rec 1: 50% or more → ordinary windows where nothing moves also cross, just by being given this shape
